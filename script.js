@@ -1,6 +1,6 @@
 const similarities = [
   'We both love KitKat',
-  'We both love cuddles',
+  'Our moms talk to us the same way',
   'Jainism matters to both of us',
   'We both just like being around each other',
   'Somehow we get each other without explaining',
